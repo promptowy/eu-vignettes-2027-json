@@ -1,0 +1,4 @@
+receipt,currency,minor_units,payer,travellers
+toll01,EUR,1250,Alex,Alex|Bea|Chris
+toll02,EUR,470,Chris,Alex|Chris
+parking01,CZK,9500,Bea,Alex|Bea

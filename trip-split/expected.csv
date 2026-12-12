@@ -1,0 +1,6 @@
+currency,person,paid_minor,share_minor,balance_minor
+CZK,Alex,0,4750,-4750
+CZK,Bea,9500,4750,4750
+EUR,Alex,1250,652,598
+EUR,Bea,0,417,-417
+EUR,Chris,470,651,-181

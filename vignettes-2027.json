@@ -1,7 +1,7 @@
 {
   "schema_version": "2027.1",
-  "updated": "2026-12-11",
-  "source": "https://tolltrail.com/en/vignette-prices-2027/",
+  "updated": "2026-12-12",
+  "source": "https://tolltrail.com/en/vignette-prices-europe-2027/",
   "license": "MIT",
   "countries": [
     {
@@ -9,30 +9,42 @@
       "name": "Austria",
       "operator": "ASFINAG",
       "official_shop": "https://shop.asfinag.at/",
-      "guide_url": "https://tolltrail.com/en/vignette-austria/",
+      "guide_url": "https://tolltrail.com/en/vignette-at/",
       "currency": "EUR",
       "digital_only_from": "2027-01-01",
-      "prices_2027": { "d1": 9.8, "d10": 13.0, "m2": 32.6, "year": 108.9 },
+      "prices_2027": {
+        "d1": 9.8,
+        "d10": 13.0,
+        "m2": 32.6,
+        "year": 108.9
+      },
       "notes": "Physical windscreen stickers discontinued from Jan 1, 2027. Alpine section tolls (Brenner, Tauern, Arlberg, Karawanken) billed separately."
     },
     {
       "code": "CZ",
       "name": "Czechia",
       "operator": "eDalnice (SFDI)",
-      "official_shop": "https://edalnice.cz/",
-      "guide_url": "https://tolltrail.com/en/vignette-czechia/",
+      "official_shop": "https://edalnice.gov.cz/",
+      "guide_url": "https://tolltrail.com/en/vignette-cz/",
       "currency": "CZK",
-      "prices_2027": { "d1": 210, "d10": 290, "d30": 460, "year": 2440 },
-      "notes": "License-plate e-vignette. Zero-emission EVs exempt after submitting exemption notice."
+      "prices_2027": {},
+      "notes": "2027 prices omitted pending a dated tariff. Consult the operator for your travel dates.",
+      "price_status": "unverified",
+      "price_reference": "https://edalnice.gov.cz/en/price-list"
     },
     {
       "code": "SK",
       "name": "Slovakia",
       "operator": "eznamka.sk (NDS)",
       "official_shop": "https://eznamka.sk/",
-      "guide_url": "https://tolltrail.com/en/vignette-slovakia/",
+      "guide_url": "https://tolltrail.com/en/vignette-sk/",
       "currency": "EUR",
-      "prices_2027": { "d1": 8.1, "d10": 10.8, "d30": 17.1, "year": 90.0 },
+      "prices_2027": {
+        "d1": 8.1,
+        "d10": 10.8,
+        "d30": 17.1,
+        "year": 90.0
+      },
       "notes": "1-day vignette valid until 23:59 on the selected calendar day."
     },
     {
@@ -40,29 +52,41 @@
       "name": "Slovenia",
       "operator": "DARS e-Vinjeta",
       "official_shop": "https://evinjeta.dars.si/",
-      "guide_url": "https://tolltrail.com/en/vignette-slovenia/",
+      "guide_url": "https://tolltrail.com/en/vignette-si/",
       "currency": "EUR",
-      "prices_2027": { "d7": 16.0, "m1": 32.0, "year": 117.5 },
+      "prices_2027": {
+        "d7": 16.0,
+        "m1": 32.0,
+        "year": 117.5
+      },
       "notes": "Toll class 2A passenger cars. Karawanken Tunnel billed separately."
     },
     {
       "code": "HU",
       "name": "Hungary",
-      "operator": "NÚSZ e-Matrica",
+      "operator": "Magyar Közút Nonprofit Zrt.",
       "official_shop": "https://ematrica.nemzetiutdij.hu/",
-      "guide_url": "https://tolltrail.com/en/vignette-hungary/",
+      "guide_url": "https://tolltrail.com/en/vignette-hu/",
       "currency": "HUF",
-      "prices_2027": { "d1": 5320, "d10": 6620, "m1": 10710, "year": 59210 },
-      "notes": "Category D1 passenger vehicles up to 7 seats."
+      "prices_2027": {
+        "d1": 5630,
+        "d10": 6990,
+        "m1": 11320,
+        "year": 62560
+      },
+      "notes": "D1 national e-vignette, valid from January 2027. County and regional products use separate fees.",
+      "price_reference": "https://nemzetiutdij.hu/hu/hirek/elerhetoek-a-2027-es-e-matrica-arak"
     },
     {
       "code": "CH",
       "name": "Switzerland",
       "operator": "BAZG Via Portal",
       "official_shop": "https://via.admin.ch/",
-      "guide_url": "https://tolltrail.com/en/vignette-switzerland/",
+      "guide_url": "https://tolltrail.com/en/vignette-ch/",
       "currency": "CHF",
-      "prices_2027": { "year": 40.0 },
+      "prices_2027": {
+        "year": 40.0
+      },
       "notes": "Annual vignette only (valid 14 months: Dec 1 to Jan 31 of following year)."
     },
     {
@@ -70,7 +94,7 @@
       "name": "Croatia",
       "operator": "HAC / Crolibertas",
       "official_shop": "https://www.hac.hr/",
-      "guide_url": "https://tolltrail.com/en/tolls-croatia/",
+      "guide_url": "https://tolltrail.com/en/road-tolls-hr/",
       "currency": "EUR",
       "barrier_free_from": "2027-03-01",
       "prices_2027": {},
